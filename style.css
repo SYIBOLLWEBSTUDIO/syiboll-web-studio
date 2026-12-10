@@ -1,22 +1,26 @@
 /* ==========================================
    SYIBOLL WEB STUDIO
-   PREMIUM WEBSITE DESIGN
+   DESAIN WEBSITE PREMIUM
+   WARNA: NAVY - BIRU - EMAS - PUTIH
 ========================================== */
 
+/* WARNA UTAMA */
 :root {
     --navy: #0B1740;
     --navy-light: #14285C;
     --blue: #1E3A8A;
+    --blue-bright: #2563EB;
     --yellow: #EAB308;
     --yellow-light: #FACC15;
-    --background: #F0F9FF;
+    --background: #F4F8FF;
     --white: #FFFFFF;
     --text: #172554;
     --muted: #64748B;
-    --border: rgba(30, 58, 138, 0.12);
-    --shadow: 0 20px 60px rgba(11, 23, 64, 0.10);
+    --border: rgba(30, 58, 138, 0.13);
+    --shadow: 0 20px 60px rgba(11, 23, 64, 0.12);
 }
 
+/* PENGATURAN DASAR */
 * {
     margin: 0;
     padding: 0;
@@ -64,28 +68,26 @@ section {
     scroll-margin-top: 80px;
 }
 
-/* SCROLL PROGRESS */
-
+/* INDIKATOR GULIR */
 .scroll-progress {
     position: fixed;
     top: 0;
     left: 0;
     width: 0;
     height: 4px;
-    background: var(--yellow);
+    background: linear-gradient(90deg, var(--yellow), var(--yellow-light));
     z-index: 2000;
     box-shadow: 0 0 12px rgba(234, 179, 8, 0.7);
 }
 
-/* NAVBAR */
-
+/* NAVIGASI */
 .header {
     position: fixed;
     top: 4px;
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(11, 23, 64, 0.82);
+    background: rgba(11, 23, 64, 0.88);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
@@ -93,8 +95,8 @@ section {
 }
 
 .header.scrolled {
-    background: rgba(11, 23, 64, 0.97);
-    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.15);
+    background: rgba(11, 23, 64, 0.98);
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.18);
 }
 
 .navbar {
@@ -110,6 +112,14 @@ section {
     align-items: center;
     gap: 11px;
     color: var(--white);
+}
+
+.brand-logo {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 .brand-symbol {
@@ -192,16 +202,15 @@ section {
     transition: 0.3s;
 }
 
-/* HERO */
-
+/* BERANDA */
 .hero {
     min-height: 760px;
     position: relative;
     overflow: hidden;
     color: var(--white);
     background:
-        radial-gradient(ellipse at 80% 25%, rgba(37, 99, 235, 0.35), transparent 40%),
-        radial-gradient(ellipse at 5% 85%, rgba(234, 179, 8, 0.12), transparent 35%),
+        radial-gradient(ellipse at 80% 25%, rgba(37, 99, 235, 0.38), transparent 40%),
+        radial-gradient(ellipse at 5% 85%, rgba(234, 179, 8, 0.13), transparent 35%),
         linear-gradient(125deg, #08132F, #0B1740 55%, #142C67);
     display: flex;
     flex-direction: column;
@@ -232,7 +241,7 @@ section {
     height: 280px;
     right: 10%;
     top: 18%;
-    background: rgba(37, 99, 235, 0.10);
+    background: rgba(37, 99, 235, 0.12);
     border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -241,7 +250,7 @@ section {
     height: 150px;
     right: 42%;
     bottom: 10%;
-    background: rgba(234, 179, 8, 0.08);
+    background: rgba(234, 179, 8, 0.09);
 }
 
 .hero-layout {
@@ -266,7 +275,7 @@ section {
     border-radius: 50px;
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1.7px;
+    letter-spacing: 1.5px;
     margin-bottom: 28px;
 }
 
@@ -309,6 +318,7 @@ section {
     gap: 14px;
 }
 
+/* TOMBOL */
 .btn {
     min-height: 49px;
     display: inline-flex;
@@ -347,11 +357,12 @@ section {
 
 .hero-note {
     display: flex;
+    flex-wrap: wrap;
     gap: 18px;
     margin-top: 55px;
     color: #8FA6CE;
     font-size: 10px;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
     font-weight: 800;
 }
 
@@ -359,8 +370,7 @@ section {
     color: var(--yellow);
 }
 
-/* HERO ART */
-
+/* ILUSTRASI BERANDA */
 .hero-art {
     position: relative;
     min-height: 410px;
@@ -403,9 +413,10 @@ section {
 .art-top {
     display: flex;
     justify-content: space-between;
+    gap: 10px;
     color: #AFC0DF;
     font-size: 8px;
-    letter-spacing: 1.3px;
+    letter-spacing: 1px;
 }
 
 .art-emblem {
@@ -415,12 +426,15 @@ section {
     display: grid;
     place-items: center;
     color: var(--yellow);
-    border: 3px solid var(--yellow);
+    border: 3px solid #AFC0DF;
     border-radius: 42px;
-    font-size: 115px;
-    line-height: 1;
-    font-weight: 800;
-    box-shadow: 0 0 50px rgba(234, 179, 8, 0.13);
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.13);
+}
+
+.art-logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
 }
 
 .art-bottom {
@@ -437,7 +451,7 @@ section {
 .art-bottom p {
     color: var(--yellow);
     font-size: 10px;
-    letter-spacing: 5px;
+    letter-spacing: 4px;
     font-weight: 800;
 }
 
@@ -449,7 +463,7 @@ section {
 .floating-tag {
     position: absolute;
     z-index: 3;
-    background: #F0F9FF;
+    background: #FFFFFF;
     color: var(--navy);
     padding: 12px 16px;
     border-radius: 8px;
@@ -480,15 +494,15 @@ section {
     padding-bottom: 25px;
     display: flex;
     justify-content: space-between;
+    gap: 15px;
     color: #8FA6CE;
     font-size: 9px;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
 }
 
-/* GENERAL SECTIONS */
-
+/* BAGIAN UMUM */
 .section-light {
-    background: var(--background);
+    background: linear-gradient(180deg, #F8FAFF 0%, #EDF4FF 100%);
 }
 
 .eyebrow {
@@ -539,13 +553,12 @@ section {
     line-height: 1.9;
 }
 
-/* INTRO */
-
+/* PENGENALAN */
 .intro {
     padding: 110px 0;
     background:
-        radial-gradient(circle at 85% 50%, rgba(37, 99, 235, 0.07), transparent 28%),
-        var(--background);
+        radial-gradient(circle at 85% 50%, rgba(37, 99, 235, 0.08), transparent 28%),
+        #F8FAFF;
 }
 
 .intro-layout {
@@ -588,11 +601,12 @@ section {
     padding-bottom: 5px;
 }
 
-/* ABOUT */
-
+/* TENTANG KAMI */
 .about {
     padding: 105px 0;
-    background: linear-gradient(135deg, #E8F3FF, #F0F9FF);
+    background:
+        radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.08), transparent 30%),
+        linear-gradient(135deg, #E8F0FF, #F8FAFF);
 }
 
 .about-layout {
@@ -642,7 +656,7 @@ section {
 .about-caption {
     color: var(--white);
     font-size: 10px;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
     font-weight: 700;
     text-align: center;
 }
@@ -697,8 +711,7 @@ section {
     font-size: 10px;
 }
 
-/* SERVICES */
-
+/* LAYANAN */
 .section-dark {
     background:
         radial-gradient(circle at 95% 10%, rgba(37, 99, 235, 0.22), transparent 30%),
@@ -735,7 +748,7 @@ section {
     min-height: 280px;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 15px;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.025));
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
     transition: transform 0.35s, border-color 0.35s, background 0.35s;
 }
 
@@ -754,7 +767,7 @@ section {
 .service-card:hover {
     transform: translateY(-9px);
     border-color: rgba(234, 179, 8, 0.65);
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.035));
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.035));
 }
 
 .service-card:hover::after {
@@ -803,8 +816,7 @@ section {
     font-weight: 800;
 }
 
-/* PROCESS */
-
+/* PROSES KERJA */
 .process {
     padding: 110px 0;
 }
@@ -818,15 +830,16 @@ section {
 .process-item {
     position: relative;
     padding: 27px 23px;
-    border-top: 2px solid var(--yellow);
-    background: rgba(255, 255, 255, 0.75);
+    border-top: 3px solid var(--yellow);
+    background: rgba(255, 255, 255, 0.85);
     border-radius: 0 0 12px 12px;
-    box-shadow: 0 12px 35px rgba(30, 58, 138, 0.05);
-    transition: transform 0.3s;
+    box-shadow: 0 12px 35px rgba(30, 58, 138, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .process-item:hover {
     transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(30, 58, 138, 0.12);
 }
 
 .process-item>span {
@@ -848,11 +861,12 @@ section {
     line-height: 1.9;
 }
 
-/* PORTFOLIO */
-
+/* PORTOFOLIO */
 .portfolio {
     padding: 110px 0;
-    background: #E8F3FF;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(234, 179, 8, 0.08), transparent 25%),
+        #EAF2FF;
 }
 
 .portfolio-grid {
@@ -894,7 +908,8 @@ section {
     border-radius: 50%;
     right: -65px;
     bottom: -80px;
-    box-shadow: 0 0 0 25px rgba(255, 255, 255, 0.04),
+    box-shadow:
+        0 0 0 25px rgba(255, 255, 255, 0.04),
         0 0 0 50px rgba(255, 255, 255, 0.03);
 }
 
@@ -912,7 +927,7 @@ section {
 
 .portfolio-preview span {
     font-size: 9px;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
     font-weight: 800;
 }
 
@@ -926,7 +941,7 @@ section {
 
 .portfolio-preview small {
     font-size: 9px;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
 }
 
 .portfolio-info {
@@ -958,8 +973,7 @@ section {
     margin-top: 22px;
 }
 
-/* PRODUCTS */
-
+/* PRODUK DIGITAL */
 .products {
     padding: 110px 0;
     overflow: hidden;
@@ -1026,26 +1040,25 @@ section {
 }
 
 .tile-one {
-    background: var(--yellow);
+    background: linear-gradient(135deg, #FDE68A, #EAB308);
     color: var(--navy);
 }
 
 .tile-two {
-    background: #1E3A8A;
+    background: linear-gradient(135deg, #1E3A8A, #2563EB);
     color: var(--white);
     margin-top: 35px;
 }
 
 .tile-three {
-    background: #F0F9FF;
+    background: #F0F6FF;
     color: var(--navy);
     grid-column: 1 / 3;
     min-height: 145px;
     margin: -15px 35px 0 35px;
 }
 
-/* FAQ */
-
+/* PERTANYAAN UMUM */
 .faq {
     padding: 110px 0;
 }
@@ -1071,7 +1084,13 @@ section {
     border-radius: 10px;
     margin-bottom: 12px;
     padding: 19px 21px;
-    box-shadow: 0 5px 20px rgba(30, 58, 138, 0.03);
+    box-shadow: 0 5px 20px rgba(30, 58, 138, 0.04);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.faq-list details[open] {
+    border-color: rgba(234, 179, 8, 0.6);
+    box-shadow: 0 10px 25px rgba(30, 58, 138, 0.08);
 }
 
 .faq-list summary {
@@ -1107,13 +1126,12 @@ section {
     padding-top: 14px;
 }
 
-/* CONTACT */
-
+/* KONTAK */
 .contact-section {
     padding: 100px 0;
     background:
-        radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.25), transparent 45%),
-        var(--navy);
+        radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.28), transparent 45%),
+        linear-gradient(135deg, #08132F, #0B1740);
 }
 
 .contact-box {
@@ -1121,7 +1139,7 @@ section {
     padding: 70px 25px;
     border: 1px solid rgba(255, 255, 255, 0.13);
     border-radius: 22px;
-    background: linear-gradient(140deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.025));
+    background: linear-gradient(140deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
     box-shadow: 0 30px 70px rgba(0, 0, 0, 0.15);
 }
 
@@ -1151,13 +1169,12 @@ section {
     color: #8FA6CE;
     margin-top: 25px;
     font-size: 9px;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
 }
 
-/* FOOTER */
-
+/* BAGIAN BAWAH WEBSITE */
 .footer {
-    background: #07112D;
+    background: linear-gradient(135deg, #060E27, #0B1740 65%, #14285C);
     color: var(--white);
     padding: 75px 0 20px;
 }
@@ -1211,8 +1228,7 @@ section {
     font-size: 9px;
 }
 
-/* SCROLL REVEAL */
-
+/* ANIMASI KEMUNCULAN */
 .reveal {
     opacity: 0;
     transform: translateY(35px);
@@ -1224,7 +1240,11 @@ section {
     transform: translateY(0);
 }
 
-/* REDUCED MOTION */
+/* AKSESIBILITAS */
+::selection {
+    background: var(--yellow);
+    color: var(--navy);
+}
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1243,7 +1263,6 @@ section {
 }
 
 /* TABLET */
-
 @media (max-width: 1000px) {
     .nav-links {
         gap: 13px;
@@ -1270,8 +1289,7 @@ section {
     }
 }
 
-/* MOBILE */
-
+/* TAMPILAN HP */
 @media (max-width: 760px) {
     .container {
         width: min(100% - 36px, 600px);
@@ -1279,6 +1297,10 @@ section {
 
     .navbar {
         min-height: 72px;
+    }
+
+    .brand-logo {
+        width: 165px;
     }
 
     .menu-toggle {
@@ -1383,7 +1405,11 @@ section {
     .art-emblem {
         width: 125px;
         height: 125px;
-        font-size: 90px;
+    }
+
+    .art-logo {
+        width: 95px;
+        height: 95px;
     }
 
     .art-bottom h2 {
@@ -1518,8 +1544,7 @@ section {
     }
 }
 
-/* SMALL MOBILE */
-
+/* HP BERUKURAN KECIL */
 @media (max-width: 380px) {
     .hero h1 {
         font-size: 36px;
@@ -1536,5 +1561,13 @@ section {
     .btn {
         padding: 11px 15px;
         font-size: 10px;
+    }
+
+    .brand-logo {
+        width: 145px;
+    }
+
+    .art-top {
+        font-size: 7px;
     }
 }
