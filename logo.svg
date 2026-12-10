@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 250"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">SYIBOLL WEB STUDIO</title>
+  <desc id="desc">Minimalist infinity-inspired custom brand logo.</desc>
+
+  <defs>
+    <linearGradient id="symbolBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3158B8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CUSTOM INFINITY SYMBOL -->
+  <path
+    d="M45 124
+       C85 48 165 48 225 124
+       C285 200 365 200 405 124
+       C365 48 285 48 225 124
+       C165 200 85 200 45 124"
+    fill="none"
+    stroke="url(#symbolBlue)"
+    stroke-width="27"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- SIGNATURE GOLD ACCENT -->
+  <path
+    d="M45 124
+       C85 48 165 48 225 124"
+    fill="none"
+    stroke="#EAB308"
+    stroke-width="27"
+    stroke-linecap="round"/>
+
+  <!-- BRAND WORDMARK -->
+  <text
+    x="455"
+    y="145"
+    font-family="Sora, Outfit, sans-serif"
+    font-size="88"
+    font-weight="800"
+    letter-spacing="-3"
+    fill="#FACC15">
+    SYIBOLL
+  </text>
+
+  <!-- BUSINESS CATEGORY -->
+  <text
+    x="461"
+    y="190"
+    font-family="Sora, Outfit, sans-serif"
+    font-size="30"
+    font-weight="600"
+    letter-spacing="8"
+    fill="#ffffff">
+    WEB STUDIO
+  </text>
+
+</svg>

@@ -1,0 +1,25 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 450 250">
+
+  <path
+    d="M45 124
+       C85 48 165 48 225 124
+       C285 200 365 200 405 124
+       C365 48 285 48 225 124
+       C165 200 85 200 45 124"
+    fill="none"
+    stroke="#1E3A8A"
+    stroke-width="27"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <path
+    d="M45 124
+       C85 48 165 48 225 124"
+    fill="none"
+    stroke="#EAB308"
+    stroke-width="27"
+    stroke-linecap="round"/>
+
+</svg>
