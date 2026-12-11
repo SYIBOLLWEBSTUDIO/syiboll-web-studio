@@ -5,642 +5,616 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SYIBOLL WEB STUDIO | Jasa Pembuatan Website dan Solusi Digital</title>
-
+    <title>SYIBOLL WEB STUDIO | Solusi Digital Terintegrasi</title>
     <meta name="description"
-        content="SYIBOLL WEB STUDIO menyediakan layanan pembuatan website, pengembangan perangkat lunak, desain kreatif, produk digital, dan solusi teknologi.">
-
-    <meta name="keywords"
-        content="SYIBOLL WEB STUDIO, jasa pembuatan website, pengembang web, pengembang aplikasi, solusi digital, desain website">
-
-    <meta name="author" content="SYIBOLL WEB STUDIO">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#1E3A8A">
+        content="SYIBOLL WEB STUDIO membantu mengembangkan ide melalui layanan website, desain kreatif, produk digital, video, edukasi, dan otomatisasi bisnis.">
+    <meta name="theme-color" content="#0B1740">
 
     <meta property="og:title" content="SYIBOLL WEB STUDIO">
-    <meta property="og:description"
-        content="Membangun, menciptakan, dan menghadirkan inovasi. Solusi digital untuk masa depan bisnis Anda.">
+    <meta property="og:description" content="Bangun ide. Ciptakan masa depan.">
     <meta property="og:type" content="website">
 
+    <link rel="icon" href="logo-icon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-
     <div class="scroll-progress" id="scrollProgress"></div>
 
-    <!-- NAVIGASI -->
+    <!-- HEADER -->
     <header class="header" id="header">
-        <nav class="navbar container">
-
-            <a href="#beranda" class="brand" aria-label="SYIBOLL WEB STUDIO">
-                <img src="logo.svg" alt="Logo SYIBOLL WEB STUDIO" class="brand-logo">
+        <div class="container navbar">
+            <a href="#beranda" class="brand" aria-label="SYIBOLL WEB STUDIO - Beranda">
+                <img src="logo.svg" alt="SYIBOLL WEB STUDIO" class="brand-logo">
             </a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#tentang">Tentang</a></li>
-                <li><a href="#layanan">Layanan</a></li>
-                <li><a href="#proses">Proses Kerja</a></li>
-                <li><a href="#portofolio">Portofolio</a></li>
-                <li><a href="#produk">Produk</a></li>
-                <li><a href="#kontak" class="nav-cta">Hubungi Kami ↗</a></li>
-            </ul>
-
-        </nav>
+            <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#layanan" class="nav-link">Layanan</a>
+                <a href="#proses" class="nav-link">Proses</a>
+                <a href="#portofolio" class="nav-link">Portofolio</a>
+                <a href="#produk" class="nav-link">Produk</a>
+                <a href="#kontak" class="nav-cta">Hubungi Kami <span>↗</span></a>
+            </nav>
+        </div>
     </header>
 
     <main>
-
-        <!-- BERANDA -->
+        <!-- HERO -->
         <section class="hero" id="beranda">
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
 
-            <div class="hero-grid"></div>
-            <div class="hero-orb orb-one"></div>
-            <div class="hero-orb orb-two"></div>
-
-            <div class="container hero-layout">
-
+            <div class="container hero-container">
                 <div class="hero-content reveal">
-
-                    <div class="hero-label">
+                    <div class="eyebrow hero-eyebrow">
                         <span class="status-dot"></span>
-                        SOLUSI DIGITAL DAN TEKNOLOGI
+                        PERUSAHAAN SOLUSI DIGITAL
                     </div>
 
                     <h1>
-                        Kami Membangun
-                        <span>Pengalaman Digital</span>
-                        yang Bermakna.
+                        Bangun Ide.<br>
+                        Ciptakan <span>Masa Depan.</span>
                     </h1>
 
                     <p class="hero-description">
-                        Mengubah ide menjadi solusi digital melalui
-                        teknologi, kreativitas, dan inovasi yang
-                        dirancang untuk masa depan.
+                        Kami menggabungkan teknologi, kreativitas, dan strategi
+                        untuk membantu mengembangkan ide menjadi solusi digital
+                        yang bernilai.
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#layanan" class="btn btn-yellow">
+                        <a href="#layanan" class="btn btn-primary">
                             Jelajahi Layanan <span>↗</span>
                         </a>
-
                         <a href="#tentang" class="btn btn-outline">
-                            Kenali Kami
+                            Kenali Perusahaan
                         </a>
                     </div>
 
                     <div class="hero-note">
-                        <span>BANGUN.</span>
-                        <span>CIPTAKAN.</span>
-                        <span>BERINOVASI.</span>
+                        <span class="hero-note-line"></span>
+                        <span>BUILD. CREATE. INNOVATE.</span>
                     </div>
-
                 </div>
 
-                <div class="hero-art reveal">
+                <div class="hero-visual reveal">
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
 
-                    <div class="art-glow"></div>
-
-                    <div class="art-card">
-                        <div class="art-top">
-                            <span>SYIBOLL / 001</span>
-                            <span>TEKNOLOGI KREATIF</span>
+                    <div class="hero-main-card">
+                        <div class="hero-card-top">
+                            <span class="card-label">DIGITAL SOLUTIONS</span>
+                            <span class="card-indicator"></span>
                         </div>
 
-                        <div class="art-emblem">
-                            <img src="logo-icon.svg" alt="Simbol SYIBOLL WEB STUDIO" class="art-logo">
+                        <div class="hero-monogram">
+                            <span>S</span>
+                            <div class="monogram-ring"></div>
                         </div>
 
-                        <div class="art-bottom">
+                        <div class="hero-card-bottom">
                             <div>
-                                <h2>SYIBOLL</h2>
-                                <p>STUDIO WEB</p>
+                                <strong>SYIBOLL</strong>
+                                <small>WEB STUDIO</small>
                             </div>
-                            <span class="art-arrow">↗</span>
+                            <span class="card-arrow">↗</span>
                         </div>
                     </div>
 
-                    <div class="floating-tag tag-top">
-                        <span>✦</span> IDE KREATIF
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>Kreativitas</strong>
+                            <small>Ide menjadi solusi</small>
+                        </div>
                     </div>
 
-                    <div class="floating-tag tag-bottom">
-                        INOVASI DIGITAL
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon">⌘</span>
+                        <div>
+                            <strong>Teknologi</strong>
+                            <small>Membangun masa depan</small>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
 
             <div class="hero-bottom container">
-                <span>STUDIO DIGITAL INDEPENDEN</span>
-                <span>GULIR UNTUK MENJELAJAHI ↓</span>
+                <span>BERPIKIR LEBIH JAUH</span>
+                <span class="hero-bottom-line"></span>
+                <span>BERKARYA LEBIH BAIK</span>
             </div>
-
         </section>
 
-        <!-- PENGENALAN -->
-        <section class="intro section-light">
-
-            <div class="container intro-layout">
-
-                <div class="intro-label reveal">
-                    <span class="eyebrow">01 / SIAPA KAMI</span>
-                    <span class="line"></span>
-                </div>
-
-                <div class="intro-content reveal">
-                    <h2>
-                        Bukan hanya tentang teknologi.
-                        Ini tentang <span>menciptakan kemungkinan.</span>
-                    </h2>
-
-                    <p>
-                        SYIBOLL WEB STUDIO merupakan studio digital
-                        yang mengembangkan solusi teknologi, layanan
-                        kreatif, dan produk digital untuk berbagai
-                        kebutuhan bisnis maupun individu.
-                    </p>
-
-                    <a href="#tentang" class="text-link">
-                        Kenali SYIBOLL lebih lanjut ↗
-                    </a>
-                </div>
-
+        <!-- INTRO -->
+        <section class="intro-section">
+            <div class="container intro-grid reveal">
+                <p class="intro-label">MITRA PENGEMBANGAN DIGITAL</p>
+                <h2>
+                    Satu tempat untuk berbagai
+                    <span>kebutuhan digital.</span>
+                </h2>
+                <p class="intro-description">
+                    Dari pengembangan website hingga solusi kreatif dan
+                    otomatisasi, kami membangun layanan yang saling terhubung.
+                </p>
             </div>
-
         </section>
 
-        <!-- TENTANG KAMI -->
-        <section class="about section-light" id="tentang">
-
-            <div class="container about-layout">
-
-                <div class="about-visual reveal">
-                    <div class="about-decoration"></div>
-
-                    <div class="about-card">
-                        <span class="about-number">S.</span>
-                        <span class="about-caption">
-                            IDE MENJADI<br>SOLUSI DIGITAL
-                        </span>
-                    </div>
-
-                    <div class="about-sticker">
-                        BANGUN<br>MASA DEPAN
-                    </div>
-                </div>
-
-                <div class="about-content reveal">
-
-                    <span class="eyebrow">02 / TENTANG SYIBOLL</span>
-
-                    <h2>
-                        Menghubungkan
-                        <span>ide, kreativitas,</span>
-                        dan teknologi.
-                    </h2>
-
-                    <p>
-                        Kami membangun SYIBOLL WEB STUDIO sebagai
-                        perusahaan digital yang berfokus pada
-                        pengembangan layanan teknologi dan kreativitas.
-                    </p>
-
-                    <p>
-                        Dengan pendekatan yang terstruktur, kami ingin
-                        menghadirkan solusi yang mudah digunakan,
-                        fungsional, dan memiliki nilai bagi penggunanya.
-                    </p>
-
-                    <div class="about-values">
-                        <div>
-                            <strong>01</strong>
-                            <span>Inovasi</span>
-                        </div>
-                        <div>
-                            <strong>02</strong>
-                            <span>Kreativitas</span>
-                        </div>
-                        <div>
-                            <strong>03</strong>
-                            <span>Teknologi</span>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- LAYANAN -->
-        <section class="services section-dark" id="layanan">
-
+        <!-- ABOUT -->
+        <section class="section about-section" id="tentang">
             <div class="container">
-
                 <div class="section-heading reveal">
-                    <div>
-                        <span class="eyebrow eyebrow-yellow">03 / APA YANG KAMI KERJAKAN</span>
-                        <h2>Keahlian <span>Digital Kami.</span></h2>
+                    <span class="section-label">TENTANG KAMI</span>
+                    <h2>Membangun lebih dari sekadar <span>tampilan.</span></h2>
+                    <p>
+                        Kami berfokus pada solusi yang memiliki tujuan,
+                        fungsi, dan nilai bagi penggunanya.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-visual reveal">
+                        <div class="about-visual-inner">
+                            <div class="about-symbol">S</div>
+                            <div class="about-visual-caption">
+                                <span>SYIBOLL WEB STUDIO</span>
+                                <small>BUILD. CREATE. INNOVATE.</small>
+                            </div>
+                        </div>
+                        <div class="about-decoration"></div>
                     </div>
 
+                    <div class="about-content reveal">
+                        <span class="content-kicker">IDENTITAS PERUSAHAAN</span>
+                        <h3>Teknologi bertemu kreativitas.</h3>
+                        <p>
+                            SYIBOLL WEB STUDIO merupakan brand pengembangan
+                            solusi digital yang dirancang untuk menjawab berbagai
+                            kebutuhan teknologi dan kreativitas.
+                        </p>
+                        <p>
+                            Kami mengembangkan layanan secara bertahap dengan
+                            mengutamakan kualitas, komunikasi, dan proses kerja
+                            yang terarah.
+                        </p>
+
+                        <div class="about-points">
+                            <div class="about-point">
+                                <span class="point-check">✓</span>
+                                <span>Berorientasi pada kebutuhan pengguna</span>
+                            </div>
+                            <div class="about-point">
+                                <span class="point-check">✓</span>
+                                <span>Mengutamakan fungsi dan kualitas</span>
+                            </div>
+                            <div class="about-point">
+                                <span class="point-check">✓</span>
+                                <span>Terus berkembang bersama teknologi</span>
+                            </div>
+                        </div>
+
+                        <a href="#kontak" class="text-link">
+                            Mulai diskusi <span>↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section services-section" id="layanan">
+            <div class="container">
+                <div class="section-heading section-heading-light reveal">
+                    <span class="section-label">DIVISI PERUSAHAAN</span>
+                    <h2>Enam divisi. Satu <span>visi digital.</span></h2>
                     <p>
-                        Berbagai bidang layanan untuk mendukung
-                        kebutuhan digital yang terus berkembang.
+                        Beragam bidang layanan yang dikembangkan untuk
+                        mendukung kebutuhan individu, bisnis, dan organisasi.
                     </p>
                 </div>
 
                 <div class="services-grid">
-
                     <article class="service-card reveal">
-                        <span class="service-number">01</span>
-                        <div class="service-icon">⌘</div>
-                        <h3>Website dan Perangkat Lunak</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">01</span>
+                            <span class="service-icon">&lt;/&gt;</span>
+                        </div>
+                        <h3>Web & Software</h3>
                         <p>
-                            Pembuatan website, aplikasi,
-                            sistem informasi, dan solusi perangkat lunak.
+                            Pengembangan website, aplikasi, sistem informasi,
+                            dan solusi perangkat lunak.
                         </p>
-                        <a href="#kontak">Pelajari layanan ↗</a>
+                        <span class="service-tag">Pengembangan Teknologi</span>
                     </article>
 
                     <article class="service-card reveal">
-                        <span class="service-number">02</span>
-                        <div class="service-icon">✳</div>
-                        <h3>Studio Kreatif</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">02</span>
+                            <span class="service-icon">✳</span>
+                        </div>
+                        <h3>Creative Studio</h3>
                         <p>
-                            Desain grafis, identitas visual,
-                            materi promosi, dan kebutuhan kreatif.
+                            Desain grafis, identitas merek, materi visual,
+                            dan kebutuhan desain digital.
                         </p>
-                        <a href="#kontak">Pelajari layanan ↗</a>
+                        <span class="service-tag">Kreativitas Visual</span>
                     </article>
 
                     <article class="service-card reveal">
-                        <span class="service-number">03</span>
-                        <div class="service-icon">▧</div>
-                        <h3>Produk Digital</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">03</span>
+                            <span class="service-icon">▧</span>
+                        </div>
+                        <h3>Digital Products</h3>
                         <p>
-                            Templat, dokumen digital,
-                            aset desain, dan produk siap digunakan.
+                            Pengembangan produk digital seperti template,
+                            e-book, dan aset digital.
                         </p>
-                        <a href="#produk">Jelajahi produk ↗</a>
+                        <span class="service-tag">Produk Digital</span>
                     </article>
 
                     <article class="service-card reveal">
-                        <span class="service-number">04</span>
-                        <div class="service-icon">▶</div>
-                        <h3>Video dan Konten</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">04</span>
+                            <span class="service-icon">▶</span>
+                        </div>
+                        <h3>Video & Content</h3>
                         <p>
-                            Penyuntingan video, konten digital,
-                            dan produksi materi komunikasi.
+                            Produksi video, penyuntingan, dan pengembangan
+                            konten digital.
                         </p>
-                        <a href="#kontak">Pelajari layanan ↗</a>
+                        <span class="service-tag">Media & Konten</span>
                     </article>
 
                     <article class="service-card reveal">
-                        <span class="service-number">05</span>
-                        <div class="service-icon">◎</div>
-                        <h3>Pendidikan Digital</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">05</span>
+                            <span class="service-icon">⌘</span>
+                        </div>
+                        <h3>Digital Education</h3>
                         <p>
-                            Materi pembelajaran, panduan,
-                            dan edukasi teknologi digital.
+                            Materi pembelajaran, panduan digital,
+                            dan produk edukasi.
                         </p>
-                        <a href="#kontak">Pelajari layanan ↗</a>
+                        <span class="service-tag">Edukasi Digital</span>
                     </article>
 
                     <article class="service-card reveal">
-                        <span class="service-number">06</span>
-                        <div class="service-icon">⌘</div>
-                        <h3>Otomatisasi dan Administrasi</h3>
+                        <div class="service-card-top">
+                            <span class="service-number">06</span>
+                            <span class="service-icon">⚙</span>
+                        </div>
+                        <h3>Automation & Admin</h3>
                         <p>
-                            Pengelolaan data, sistem administrasi,
-                            dan otomatisasi alur kerja.
+                            Otomatisasi pekerjaan, alur administrasi,
+                            dan pengelolaan proses bisnis.
                         </p>
-                        <a href="#kontak">Pelajari layanan ↗</a>
+                        <span class="service-tag">Efisiensi Operasional</span>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- PROSES KERJA -->
-        <section class="process section-light" id="proses">
-
+        <!-- PROCESS -->
+        <section class="section process-section" id="proses">
             <div class="container">
-
                 <div class="section-heading reveal">
-                    <div>
-                        <span class="eyebrow">04 / CARA KAMI BEKERJA</span>
-                        <h2>Dari Ide <span>Menjadi Kenyataan.</span></h2>
-                    </div>
-
+                    <span class="section-label">ALUR KERJA</span>
+                    <h2>Proses yang jelas. Hasil yang <span>terarah.</span></h2>
                     <p>
-                        Proses kerja yang terarah agar setiap proyek
-                        memiliki tujuan dan hasil yang jelas.
+                        Setiap pekerjaan dimulai dari pemahaman kebutuhan
+                        hingga pemeriksaan hasil akhir.
                     </p>
                 </div>
 
                 <div class="process-grid">
+                    <article class="process-card reveal">
+                        <span class="process-number">01</span>
+                        <div class="process-line"></div>
+                        <h3>Diskusi</h3>
+                        <p>Memahami kebutuhan, tujuan, dan ruang lingkup pekerjaan.</p>
+                    </article>
 
-                    <div class="process-item reveal">
-                        <span>01</span>
-                        <h3>Memahami</h3>
-                        <p>Memahami kebutuhan dan tujuan proyek.</p>
-                    </div>
+                    <article class="process-card reveal">
+                        <span class="process-number">02</span>
+                        <div class="process-line"></div>
+                        <h3>Perencanaan</h3>
+                        <p>Menyusun konsep, alur kerja, dan rancangan solusi.</p>
+                    </article>
 
-                    <div class="process-item reveal">
-                        <span>02</span>
-                        <h3>Merencanakan</h3>
-                        <p>Menyusun konsep, strategi, dan perencanaan.</p>
-                    </div>
+                    <article class="process-card reveal">
+                        <span class="process-number">03</span>
+                        <div class="process-line"></div>
+                        <h3>Produksi</h3>
+                        <p>Mengembangkan solusi berdasarkan kesepakatan.</p>
+                    </article>
 
-                    <div class="process-item reveal">
-                        <span>03</span>
-                        <h3>Mengembangkan</h3>
-                        <p>Mengembangkan solusi berdasarkan rencana.</p>
-                    </div>
-
-                    <div class="process-item reveal">
-                        <span>04</span>
-                        <h3>Menyerahkan</h3>
-                        <p>Melakukan pemeriksaan dan penyerahan hasil.</p>
-                    </div>
-
+                    <article class="process-card reveal">
+                        <span class="process-number">04</span>
+                        <div class="process-line"></div>
+                        <h3>Pemeriksaan</h3>
+                        <p>Melakukan pengujian, revisi, dan penyerahan hasil.</p>
+                    </article>
                 </div>
-
             </div>
-
         </section>
 
-        <!-- PORTOFOLIO -->
-        <section class="portfolio section-light" id="portofolio">
-
+        <!-- PORTFOLIO -->
+        <section class="section portfolio-section" id="portofolio">
             <div class="container">
-
-                <div class="section-heading reveal">
-                    <div>
-                        <span class="eyebrow">05 / KARYA PILIHAN</span>
-                        <h2>Ide Menjadi <span>Karya.</span></h2>
+                <div class="portfolio-heading reveal">
+                    <div class="section-heading">
+                        <span class="section-label">PORTOFOLIO</span>
+                        <h2>Ide yang diwujudkan menjadi <span>karya.</span></h2>
+                        <p>
+                            Beberapa contoh konsep visual dan demonstrasi
+                            kemampuan yang dapat dikembangkan.
+                        </p>
                     </div>
-
-                    <p>
-                        Area untuk menampilkan karya dan proyek
-                        yang dikembangkan oleh SYIBOLL.
-                    </p>
+                    <span class="portfolio-note">PROYEK KONSEP / DEMONSTRASI</span>
                 </div>
 
                 <div class="portfolio-grid">
-
                     <article class="portfolio-card reveal">
-                        <div class="portfolio-preview preview-one">
-                            <span>DESAIN WEBSITE</span>
-                            <strong>WEBSITE<br>BISNIS.</strong>
-                            <small>01 / PROYEK KONSEP</small>
+                        <div class="portfolio-preview preview-web">
+                            <div class="browser-bar">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="preview-web-content">
+                                <div class="preview-web-sidebar"></div>
+                                <div class="preview-web-main">
+                                    <div class="preview-line large"></div>
+                                    <div class="preview-line"></div>
+                                    <div class="preview-blocks">
+                                        <i></i><i></i><i></i>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="portfolio-info">
                             <div>
-                                <h3>Website Bisnis</h3>
-                                <p>Website profil perusahaan</p>
+                                <span class="portfolio-category">WEB DEVELOPMENT</span>
+                                <h3>Konsep Website Bisnis</h3>
                             </div>
-                            <span>↗</span>
+                            <span class="portfolio-arrow">↗</span>
                         </div>
                     </article>
 
                     <article class="portfolio-card reveal">
-                        <div class="portfolio-preview preview-two">
-                            <span>DESAIN KREATIF</span>
-                            <strong>IDENTITAS<br>VISUAL.</strong>
-                            <small>02 / PROYEK KONSEP</small>
+                        <div class="portfolio-preview preview-design">
+                            <div class="design-shape design-shape-one"></div>
+                            <div class="design-shape design-shape-two"></div>
+                            <div class="design-title">CREATE<br><span>MORE.</span></div>
+                            <div class="design-caption">VISUAL IDENTITY CONCEPT</div>
                         </div>
                         <div class="portfolio-info">
                             <div>
-                                <h3>Identitas Visual</h3>
-                                <p>Konsep identitas visual</p>
+                                <span class="portfolio-category">CREATIVE DESIGN</span>
+                                <h3>Konsep Identitas Visual</h3>
                             </div>
-                            <span>↗</span>
+                            <span class="portfolio-arrow">↗</span>
                         </div>
                     </article>
 
                     <article class="portfolio-card reveal">
-                        <div class="portfolio-preview preview-three">
-                            <span>SISTEM DIGITAL</span>
-                            <strong>DASBOR<br>ADMINISTRASI.</strong>
-                            <small>03 / PROYEK KONSEP</small>
+                        <div class="portfolio-preview preview-system">
+                            <div class="system-window">
+                                <div class="system-top"></div>
+                                <div class="system-content">
+                                    <div class="system-sidebar"></div>
+                                    <div class="system-main">
+                                        <div class="system-stats">
+                                            <i></i><i></i><i></i>
+                                        </div>
+                                        <div class="system-chart">
+                                            <span></span><span></span><span></span>
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="portfolio-info">
                             <div>
-                                <h3>Dasbor Administrasi</h3>
-                                <p>Konsep sistem administrasi</p>
+                                <span class="portfolio-category">WEB APPLICATION</span>
+                                <h3>Konsep Dashboard Admin</h3>
                             </div>
-                            <span>↗</span>
+                            <span class="portfolio-arrow">↗</span>
                         </div>
                     </article>
-
                 </div>
-
-                <p class="portfolio-note">
-                    Catatan: kartu di atas adalah contoh konsep portofolio,
-                    bukan klaim proyek klien yang telah diselesaikan.
-                </p>
-
             </div>
-
         </section>
 
-        <!-- PRODUK DIGITAL -->
-        <section class="products section-dark" id="produk">
-
-            <div class="container product-layout">
-
-                <div class="product-content reveal">
-                    <span class="eyebrow eyebrow-yellow">06 / PRODUK DIGITAL</span>
-
-                    <h2>
-                        Perangkat Digital.
-                        <span>Dirancang untuk Berkarya.</span>
-                    </h2>
-
+        <!-- PRODUCTS -->
+        <section class="section products-section" id="produk">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">PRODUK DIGITAL</span>
+                    <h2>Solusi praktis dalam bentuk <span>digital.</span></h2>
                     <p>
-                        Produk digital yang dirancang untuk membantu
-                        pekerjaan menjadi lebih terstruktur,
-                        praktis, dan efisien.
+                        Area pengembangan produk digital yang akan disiapkan
+                        secara bertahap.
                     </p>
-
-                    <a href="#kontak" class="btn btn-yellow">
-                        Lihat Produk <span>↗</span>
-                    </a>
                 </div>
 
-                <div class="product-showcase reveal">
+                <div class="products-grid">
+                    <article class="product-card reveal">
+                        <div class="product-icon">▤</div>
+                        <span class="product-type">PRODUK 01</span>
+                        <h3>Template Digital</h3>
+                        <p>
+                            Template praktis untuk membantu pekerjaan
+                            dan kebutuhan sehari-hari.
+                        </p>
+                        <span class="product-status">Katalog segera tersedia</span>
+                    </article>
 
-                    <div class="product-tile tile-one">
-                        <span>01</span>
-                        <strong>TEMPlAT<br>BISNIS</strong>
-                        <small>Sumber Daya Digital</small>
-                    </div>
+                    <article class="product-card reveal">
+                        <div class="product-icon">▧</div>
+                        <span class="product-type">PRODUK 02</span>
+                        <h3>E-book & Panduan</h3>
+                        <p>
+                            Materi digital yang disusun untuk membantu
+                            proses belajar dan pengembangan kemampuan.
+                        </p>
+                        <span class="product-status">Katalog segera tersedia</span>
+                    </article>
 
-                    <div class="product-tile tile-two">
-                        <span>02</span>
-                        <strong>PERANGKAT<br>PRODUKTIVITAS</strong>
-                        <small>Solusi Praktis</small>
-                    </div>
-
-                    <div class="product-tile tile-three">
-                        <span>03</span>
-                        <strong>ASET<br>KREATIF</strong>
-                        <small>Sumber Daya Desain</small>
-                    </div>
-
+                    <article class="product-card reveal">
+                        <div class="product-icon">✳</div>
+                        <span class="product-type">PRODUK 03</span>
+                        <h3>Aset Kreatif</h3>
+                        <p>
+                            Kumpulan aset visual untuk mendukung
+                            kebutuhan desain dan konten.
+                        </p>
+                        <span class="product-status">Katalog segera tersedia</span>
+                    </article>
                 </div>
-
             </div>
-
         </section>
 
-        <!-- PERTANYAAN UMUM -->
-        <section class="faq section-light" id="faq">
-
-            <div class="container faq-layout">
-
-                <div class="faq-heading reveal">
-                    <span class="eyebrow">07 / PERTANYAAN UMUM</span>
-                    <h2>Pertanyaan yang <span>Sering Diajukan.</span></h2>
-                    <p>Beberapa pertanyaan mengenai SYIBOLL WEB STUDIO.</p>
+        <!-- FAQ -->
+        <section class="section faq-section" id="faq">
+            <div class="container faq-grid">
+                <div class="section-heading reveal">
+                    <span class="section-label">INFORMASI</span>
+                    <h2>Ada yang ingin <span>ditanyakan?</span></h2>
+                    <p>
+                        Temukan jawaban untuk beberapa pertanyaan
+                        umum mengenai layanan kami.
+                    </p>
                 </div>
 
                 <div class="faq-list reveal">
-
-                    <details>
-                        <summary>Apa itu SYIBOLL WEB STUDIO?</summary>
+                    <details class="faq-item">
+                        <summary>Apa saja layanan SYIBOLL WEB STUDIO?</summary>
                         <p>
-                            SYIBOLL WEB STUDIO adalah studio digital
-                            yang berfokus pada layanan teknologi,
-                            kreativitas, dan produk digital.
+                            Kami mengembangkan enam bidang layanan:
+                            Web & Software, Creative Studio, Digital Products,
+                            Video & Content, Digital Education, serta
+                            Automation & Admin.
                         </p>
                     </details>
 
-                    <details>
-                        <summary>Apa saja layanan yang tersedia?</summary>
+                    <details class="faq-item">
+                        <summary>Bagaimana cara memesan layanan?</summary>
                         <p>
-                            Layanan kami mencakup pengembangan website,
-                            desain kreatif, produk digital, konten,
-                            edukasi, dan otomatisasi.
+                            Hubungi kami melalui WhatsApp, sampaikan kebutuhan
+                            pekerjaan, lalu diskusikan ruang lingkup dan
+                            kesepakatan sebelum pekerjaan dimulai.
                         </p>
                     </details>
 
-                    <details>
-                        <summary>Bagaimana cara memulai kerja sama?</summary>
+                    <details class="faq-item">
+                        <summary>Apakah semua layanan sudah tersedia?</summary>
                         <p>
-                            Hubungi kami melalui kontak yang tersedia
-                            dan jelaskan kebutuhan proyek Anda.
+                            Layanan dikembangkan secara bertahap. Ketersediaan
+                            setiap layanan akan dikonfirmasi saat diskusi awal.
                         </p>
                     </details>
 
-                    <details>
-                        <summary>Apakah menerima proyek khusus?</summary>
+                    <details class="faq-item">
+                        <summary>Apakah bisa meminta layanan khusus?</summary>
                         <p>
-                            Kebutuhan khusus dapat didiskusikan
-                            terlebih dahulu untuk menilai ruang
-                            lingkup dan kemampuan pengerjaannya.
+                            Bisa. Silakan jelaskan kebutuhan dan tujuan
+                            pekerjaan agar kami dapat menilai kesesuaian
+                            layanan dan ruang lingkupnya.
                         </p>
                     </details>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- KONTAK -->
+        <!-- CONTACT -->
         <section class="contact-section" id="kontak">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div class="contact-decoration"></div>
 
-            <div class="container contact-box reveal">
+                    <div class="contact-content">
+                        <span class="section-label">MULAI BERSAMA KAMI</span>
+                        <h2>Punya ide? Mari <span>wujudkan.</span></h2>
+                        <p>
+                            Ceritakan kebutuhan digitalmu dan mari diskusikan
+                            solusi yang tepat untuk dikembangkan.
+                        </p>
+                        <a href="https://wa.me/6281220281548" class="btn btn-gold" id="whatsappLink" target="_blank"
+                            rel="noopener noreferrer">
+                            Hubungi Melalui WhatsApp <span>↗</span>
+                        </a>
+                    </div>
 
-                <span class="eyebrow eyebrow-yellow">08 / MARI TERHUBUNG</span>
-
-                <h2>
-                    Punya ide atau proyek digital?
-                    <span>Mari kita wujudkan bersama SYIBOLL.</span>
-                </h2>
-
-                <p>
-                    Mari diskusikan kebutuhan digital Anda
-                    dan temukan solusi yang tepat bersama SYIBOLL.
-                </p>
-
-                <a href="https://wa.me/6281220281548?text=Halo%20SYIBOLL%20WEB%20STUDIO,%20saya%20tertarik%20dengan%20layanan%20Anda."
-                    target="_blank" rel="noopener noreferrer" class="btn btn-yellow contact-button" id="whatsappLink">
-                    Hubungi SYIBOLL ↗
-                </a>
-
-                <small>BANGUN. CIPTAKAN. BERINOVASI.</small>
-
+                    <div class="contact-mark">S</div>
+                </div>
             </div>
-
         </section>
-
     </main>
 
-    <!-- BAGIAN BAWAH WEBSITE -->
+    <!-- FOOTER -->
     <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#beranda">
+                        <img src="logo.svg" alt="SYIBOLL WEB STUDIO" class="footer-logo">
+                    </a>
+                    <p>
+                        Membangun ide melalui teknologi,
+                        kreativitas, dan solusi digital.
+                    </p>
+                    <span class="footer-tagline">BUILD. CREATE. INNOVATE.</span>
+                </div>
 
-        <div class="container footer-layout">
+                <div class="footer-column">
+                    <h3>Navigasi</h3>
+                    <a href="#beranda">Beranda</a>
+                    <a href="#tentang">Tentang Kami</a>
+                    <a href="#layanan">Layanan</a>
+                    <a href="#portofolio">Portofolio</a>
+                </div>
 
-            <div class="footer-brand">
+                <div class="footer-column">
+                    <h3>Divisi</h3>
+                    <a href="#layanan">Web & Software</a>
+                    <a href="#layanan">Creative Studio</a>
+                    <a href="#layanan">Digital Products</a>
+                    <a href="#layanan">Video & Content</a>
+                    <a href="#layanan">Digital Education</a>
+                    <a href="#layanan">Automation & Admin</a>
+                </div>
 
-                <a href="#beranda" class="brand" aria-label="SYIBOLL WEB STUDIO">
-                    <img src="logo.svg" alt="Logo SYIBOLL WEB STUDIO" class="brand-logo">
-                </a>
-
-                <p>
-                    Solusi Digital dan Teknologi.
-                    Bangun. Ciptakan. Berinovasi.
-                </p>
+                <div class="footer-column">
+                    <h3>Hubungi</h3>
+                    <a href="https://wa.me/6281220281548" target="_blank" rel="noopener noreferrer">
+                        WhatsApp ↗
+                    </a>
+                    <a href="#kontak">Diskusi Proyek</a>
+                </div>
             </div>
 
-            <div class="footer-column">
-                <h4>Perusahaan</h4>
-                <a href="#tentang">Tentang Kami</a>
-                <a href="#layanan">Layanan</a>
-                <a href="#portofolio">Portofolio</a>
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> SYIBOLL WEB STUDIO. Hak cipta dilindungi.</p>
+                <a href="#beranda">Kembali ke atas ↑</a>
             </div>
-
-            <div class="footer-column">
-                <h4>Jelajahi</h4>
-                <a href="#proses">Proses Kerja</a>
-                <a href="#produk">Produk Digital</a>
-                <a href="#faq">Pertanyaan Umum</a>
-            </div>
-
-            <div class="footer-column">
-                <h4>Kontak</h4>
-                <a href="#kontak">Hubungi Kami</a>
-                <span>Indonesia</span>
-            </div>
-
         </div>
-
-        <div class="container footer-bottom">
-            <p>© <span id="currentYear"></span> SYIBOLL WEB STUDIO.</p>
-            <p>BANGUN. CIPTAKAN. BERINOVASI.</p>
-        </div>
-
     </footer>
-
-    <script src="script.js"></script>
-
 </body>
 
 </html>

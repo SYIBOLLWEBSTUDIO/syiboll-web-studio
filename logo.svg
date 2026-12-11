@@ -41,7 +41,7 @@
     x="455"
     y="145"
     font-family="Sora, Outfit, sans-serif"
-    font-size="88"
+    font-size="95"
     font-weight="800"
     letter-spacing="-3"
     fill="#FACC15">
@@ -53,10 +53,10 @@
     x="461"
     y="190"
     font-family="Sora, Outfit, sans-serif"
-    font-size="30"
-    font-weight="600"
+    font-size="40"
+    font-weight="800"
     letter-spacing="8"
-    fill="#ffffff">
+    fill="#585858">
     WEB STUDIO
   </text>
 
